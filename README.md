@@ -1,13 +1,19 @@
 <h1 align="left">Hi 👋, I'm Arfi Antasofa</h1>
-<p align="left">I'm a mobile application developer with over 2 years of experience crafting high-quality apps for both Android and iOS platforms. I specialize in Flutter development, helping clients bring their ideas to life efficiently and beautifully.</p>
+<p align="left">Flutter &amp; Android developer with 3+ years of experience building mobile apps for startups and SMEs in logistics, retail and operations. I take products from Figma to the Play Store, with a soft spot for offline-first apps and real-time tracking.</p>
 
-- 🌱 I’m currently learning **kotlin**
+- 📱 Shipped **7 apps on the Play Store**, including Driver Hub (1K+ downloads, 4.4★) and Tambal Ban Online (1K+ downloads)
 
-- 💬 Ask me about **flutter**
+- 🛠️ Building **Rumah Kaca**, a dashboard to monitor and steer AI coding agents, and **Expense**, a personal finance tracker in Flutter
 
-- 👨‍💻 All of my projects are available at [https://antsf.github.io/portofolio/index.html](https://antsf.github.io/portofolio/index.html)
+- 🌱 I'm currently learning **Swift** for native iOS
 
-- 📫 How to reach me **arfiantasofa@gmail.com**
+- 💬 Ask me about **Flutter, Kotlin and Jetpack Compose**
+
+- 💼 Open for freelance Flutter &amp; Android projects and full-time roles
+
+- 👨‍💻 Portfolio: [antsf.github.io/portofolio](https://antsf.github.io/portofolio/)
+
+- 📫 Reach me at **arfiantasofa@gmail.com**
 
 
 <!-- <div align="center">
@@ -23,7 +29,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/antasofa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="antasofa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/in/arfi-a-45aa43a3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/arfi-a-45aa43a3" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/arfi-a-45aa43a3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arfi-a-45aa43a3" height="30" width="40" /></a>
 <a href="https://instagram.com/_antsf_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_antsf_" height="30" width="40" /></a>
 </p>
 
