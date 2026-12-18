@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Arfi Antasofa</h1>
 <p align="left">Flutter &amp; Android developer with 3+ years of experience building mobile apps for startups and SMEs in logistics, retail and operations. I take products from Figma to the Play Store, with a soft spot for offline-first apps and real-time tracking.</p>
 
-- 📱 Shipped **7 apps on the Play Store**, including Driver Hub (1K+ downloads, 4.4★) and Tambal Ban Online (1K+ downloads)
+- 📱 Shipped **9 apps on the Play Store** with 8K+ downloads, including RoRo Scanner (5K+ downloads, 4.2★), Driver Hub (1K+ downloads, 4.4★) and Tambal Ban Online (1K+ downloads)
 
 - 🛠️ Building **Rumah Kaca**, a dashboard to monitor and steer AI coding agents, and **Expense**, a personal finance tracker in Flutter
 
@@ -41,16 +41,17 @@ Riverpod · BLoC · GetX · Jetpack Compose · offline-first sync · real-time t
 
 <p align="left"><img src="https://skillicons.dev/icons?i=figma,git,github,githubactions,vscode" alt="Figma, Git, GitHub, GitHub Actions, VS Code" /></p>
 
-Claude Code · AI-assisted workflow
+Claude Code · OpenCode · AI-assisted workflow
 
-<h3 align="left">Featured open source:</h3>
+<h3 align="left">Open source &amp; packages:</h3>
 
 | Repo | What it does |
 | --- | --- |
 | [flutter_corekit](https://github.com/antsf/flutter_corekit) | Core Flutter package: networking, secure storage, theming |
 | [antsf_flutter_starter](https://github.com/antsf/antsf_flutter_starter) | App-starter building blocks: go_router auth guards + Riverpod |
 | [flutter_notification_wrapper](https://github.com/antsf/flutter_notification_wrapper) | One interface over FCM and Awesome Notifications |
-| [peta-koperasi](https://github.com/antsf/peta-koperasi) | Crowdsourced map of village cooperatives across Indonesia |
+| [widget_to_img](https://pub.dev/packages/widget_to_img) [![pub](https://img.shields.io/pub/v/widget_to_img)](https://pub.dev/packages/widget_to_img) | Capture any Flutter widget as an image |
+| [save_to_dir](https://pub.dev/packages/save_to_dir) [![pub](https://img.shields.io/pub/v/save_to_dir)](https://pub.dev/packages/save_to_dir) | Android plugin to save files to a folder, with download progress and notifications |
 
 <h3 align="left">GitHub stats:</h3>
 
