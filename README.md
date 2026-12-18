@@ -49,7 +49,7 @@ Claude Code · OpenCode · AI-assisted workflow
 | --- | --- |
 | [flutter_corekit](https://github.com/antsf/flutter_corekit) | Core Flutter package: networking, secure storage, theming |
 | [antsf_flutter_starter](https://github.com/antsf/antsf_flutter_starter) | App-starter building blocks: go_router auth guards + Riverpod |
-| [flutter_notification_wrapper](https://github.com/antsf/flutter_notification_wrapper) | One interface over FCM and Awesome Notifications |
+| [flutter_notification_wrapper](https://pub.dev/packages/flutter_notification_wrapper) [![pub](https://img.shields.io/pub/v/flutter_notification_wrapper)](https://pub.dev/packages/flutter_notification_wrapper) | One interface over FCM and Awesome Notifications |
 | [widget_to_img](https://pub.dev/packages/widget_to_img) [![pub](https://img.shields.io/pub/v/widget_to_img)](https://pub.dev/packages/widget_to_img) | Capture any Flutter widget as an image |
 | [save_to_dir](https://pub.dev/packages/save_to_dir) [![pub](https://img.shields.io/pub/v/save_to_dir)](https://pub.dev/packages/save_to_dir) | Android plugin to save files to a folder, with download progress and notifications |
 
