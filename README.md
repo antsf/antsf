@@ -47,7 +47,7 @@ Claude Code · OpenCode · AI-assisted workflow
 
 | Repo | What it does |
 | --- | --- |
-| [flutter_corekit](https://github.com/antsf/flutter_corekit) | Core Flutter package: networking, secure storage, theming |
+| [antsf_flutter_corekit](https://pub.dev/packages/antsf_flutter_corekit) [![pub](https://img.shields.io/pub/v/antsf_flutter_corekit)](https://pub.dev/packages/antsf_flutter_corekit) | Core Flutter package: theming, networking, secure storage |
 | [antsf_flutter_starter](https://github.com/antsf/antsf_flutter_starter) | App-starter building blocks: go_router auth guards + Riverpod |
 | [flutter_notification_wrapper](https://pub.dev/packages/flutter_notification_wrapper) [![pub](https://img.shields.io/pub/v/flutter_notification_wrapper?include_prereleases)](https://pub.dev/packages/flutter_notification_wrapper) | One interface over FCM and Awesome Notifications |
 | [widget_to_img](https://pub.dev/packages/widget_to_img) [![pub](https://img.shields.io/pub/v/widget_to_img)](https://pub.dev/packages/widget_to_img) | Capture any Flutter widget as an image |
