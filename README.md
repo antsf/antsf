@@ -43,9 +43,11 @@ Cloudflare Workers · D1 · DNS/zone management
 
 <p align="left"><img src="https://skillicons.dev/icons?i=figma,git,github,githubactions,vscode" alt="Figma, Git, GitHub, GitHub Actions, VS Code" /></p>
 
-**Claude Code** · OpenCode · AI-assisted workflow
+**AI-assisted dev**
 
-Also use **Hermes**, **Claude Design**, Codex, **Zed**, **Antigravity** and Gemini
+Every day: **Hermes** · **Claude Code** · **Claude Design**
+
+Also use: **Zed** · **Antigravity** · OpenCode · Codex · Gemini
 
 <h3 align="left">Open source &amp; packages:</h3>
 
