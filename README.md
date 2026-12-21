@@ -5,9 +5,11 @@
 
 - 🛠️ Building **Rumah Kaca**, a dashboard to monitor and steer AI coding agents, and **Expense**, a personal finance tracker in Flutter
 
+- 🤖 Daily AI-assisted workflow with **Hermes**, **Claude Code** and **Claude Design**
+
 - 🌱 I'm currently learning **Swift** for native iOS
 
-- 💬 Ask me about **Flutter, Kotlin and Jetpack Compose**
+- 💬 Ask me about **Flutter, Kotlin, Jetpack Compose and Cloudflare Workers**
 
 - 💼 Open for freelance Flutter &amp; Android projects and full-time roles
 
