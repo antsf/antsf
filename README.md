@@ -35,7 +35,9 @@ Riverpod · BLoC · GetX · Jetpack Compose · offline-first sync · real-time t
 
 **Backend &amp; web**
 
-<p align="left"><img src="https://skillicons.dev/icons?i=firebase,supabase,nodejs,express,ts,react,nextjs,tailwind" alt="Firebase, Supabase, Node.js, Express, TypeScript, React, Next.js, Tailwind" /></p>
+<p align="left"><img src="https://skillicons.dev/icons?i=firebase,supabase,nodejs,express,ts,react,nextjs,tailwind,cloudflare" alt="Firebase, Supabase, Node.js, Express, TypeScript, React, Next.js, Tailwind, Cloudflare" /></p>
+
+Cloudflare Workers · D1 · DNS/zone management
 
 **Design &amp; workflow**
 
