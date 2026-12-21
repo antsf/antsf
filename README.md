@@ -45,6 +45,8 @@ Cloudflare Workers · D1 · DNS/zone management
 
 Claude Code · OpenCode · AI-assisted workflow
 
+Also use Hermes, Claude Design, Codex, Zed, Antigravity and Gemini
+
 <h3 align="left">Open source &amp; packages:</h3>
 
 | Repo | What it does |
