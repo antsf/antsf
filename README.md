@@ -45,9 +45,9 @@ Cloudflare Workers · D1 · DNS/zone management
 
 **AI-assisted dev**
 
-Every day: **Hermes** · **Claude Code** · **Claude Design**
+Every day: <img src="assets/icons/hermes.svg" height="18" align="center" alt="" /> **Hermes** · <img src="assets/icons/claude-code.svg" height="18" align="center" alt="" /> **Claude Code** · <img src="assets/icons/claude-design.svg" height="18" align="center" alt="" /> **Claude Design**
 
-Also use: **Zed** · **Antigravity** · OpenCode · Codex · Gemini
+Also use: <img src="assets/icons/zed.svg" height="18" align="center" alt="" /> **Zed** · <img src="assets/icons/antigravity.svg" height="18" align="center" alt="" /> **Antigravity** · <img src="assets/icons/opencode.svg" height="18" align="center" alt="" /> OpenCode · <img src="assets/icons/codex.svg" height="18" align="center" alt="" /> Codex · <img src="assets/icons/gemini.svg" height="18" align="center" alt="" /> Gemini
 
 <h3 align="left">Open source &amp; packages:</h3>
 
